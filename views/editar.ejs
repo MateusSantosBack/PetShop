@@ -1,0 +1,26 @@
+<h1>Editar Cliente</h1>
+
+<form action="/atualizar" method="post">
+
+    <input type="hidden" name="id" value="<%= registro.id %>">
+
+    <label>Nome:</label>
+    <input type="text" name="nome" value="<%= registro.nome %>">
+
+    <label>Telefone:</label>
+    <input type="tel" name="telefone" value="<%= registro.telefone %>">
+
+    <label>Idade:</label>
+    <input type="number" name="idade" value="<%= registro.idade %>">
+
+    <label>Pet:</label>
+    <input type="text" name="pet" value="<%= registro.pet %>">
+
+    <label>Raça:</label>
+    <input type="text" name="raca" value="<%= registro.raca %>">
+
+    <button type="submit">Atualizar</button>
+
+</form>
+
+<a href="/"><button>Voltar</button></a>

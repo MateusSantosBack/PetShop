@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clientes</title>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<h1>Clientes</h1>
+
+<a href="/form"><button>Adicionar Cliente</button></a>
+
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>Telefone</th>
+        <th>Idade</th>
+        <th>Pet</th>
+        <th>Raça</th>
+        <th>Ações</th>
+    </tr>
+
+    <% registros.forEach(cliente => { %>
+        <tr>
+            <td><%= cliente.nome %></td>
+            <td><%= cliente.telefone %></td>
+            <td><%= cliente.idade %></td>
+            <td><%= cliente.pet %></td>
+            <td><%= cliente.raca %></td>
+            <td class="container-buttons">
+                <a href="/editar/<%= cliente.id %>"><button>Editar</button></a>
+                <a href="/deletar/<%= cliente.id %>"><button>Excluir</button></a>
+            </td>
+        </tr>
+    <% }) %>
+</table>
+
+</body>
+</html>
